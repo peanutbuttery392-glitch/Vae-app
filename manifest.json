@@ -25,9 +25,24 @@
  ],
  "shortcuts": [
   {
-   "name": "Widget",
-   "short_name": "Widget",
+   "name": "Widgets",
+   "short_name": "Widgets",
    "url": "./#widget"
+  },
+  {
+   "name": "To-do",
+   "short_name": "To-do",
+   "url": "./#todo"
+  },
+  {
+   "name": "Calendar",
+   "short_name": "Calendar",
+   "url": "./#calendar"
+  },
+  {
+   "name": "Folders",
+   "short_name": "Folders",
+   "url": "./#folders"
   }
  ]
 }
